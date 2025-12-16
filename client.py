@@ -6,10 +6,10 @@ import json
 DT = 1/30  # 30 FPS
 
 targets = [(0.3, 0.3, 0.0), (0.3, -0.3, np.pi/2), (-0.3, -0.3, 0.0), (-0.3, 0.3, -np.pi/2)]
-duration = 1  # [s]
+duration = 10  # [s]
 
 with rsk.Client(host="192.168.100.1") as client:
-    robot = client.green1
+    robot = client.blue2
 
     # Placing the robot in initial position
     robot.goto(targets[0])
